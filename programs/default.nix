@@ -1,9 +1,14 @@
-{pkgs, inputs, ...}: {
+{
+  pkgs,
+  inputs,
+  ...
+}: {
   imports = [
     # ./neovim
     ./git
     ./tmux.nix
     ./zsh.nix
+    ./claude-code.nix
   ];
 
   home.packages = [
