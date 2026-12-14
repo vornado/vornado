@@ -12,6 +12,8 @@
   ];
 
   home.packages = [
-    inputs.neovim.packages.${pkgs.stdenv.hostPlatform.system}.nvim
+    # Build the wrapper with our own pkgs so our nixpkgs config (e.g. unfree
+    # allowances) applies, instead of the neovim flake's own nixpkgs.
+    (inputs.neovim.wrappers.neovim.wrap { inherit pkgs; })
   ];
 }

@@ -17,6 +17,10 @@
   # release notes.
   home.stateVersion = "25.05"; # Please read the comment before changing.
 
+  # Unfree packages we explicitly allow (terraform is BSL-licensed and is
+  # pulled in by the neovim config's runtime packages).
+  nixpkgs.config.allowUnfreePackages = [ "terraform" ];
+
   # The home.packages option allows you to install Nix packages into your
   # environment.
   home.packages = [
