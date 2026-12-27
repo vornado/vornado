@@ -26,6 +26,9 @@
   home.packages = [
     pkgs.fzf
     pkgs.upterm
+    pkgs.gemini-cli
+    # GitLab CLI; includes `glab stack` for stacked diffs.
+    pkgs.glab
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.
     # pkgs.hello

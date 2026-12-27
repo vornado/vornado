@@ -156,6 +156,11 @@
     ];
   };
 
+  programs.gh = {
+    enable = true;
+    settings.git_protocol = "ssh";
+  };
+
   programs.delta = {
     enable = true;
     enableGitIntegration = true;
